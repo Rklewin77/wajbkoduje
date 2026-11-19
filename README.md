@@ -39,6 +39,7 @@ Różnica jak między wzięciem cukierka od obcego a przeczytaniem składu.
 | [`krotko/`](krotko/) | Jedno słowo i z długiej odpowiedzi AI zostaje kilka zdań po ludzku | „AI gada za dużo" |
 | [`mody-limit/`](mody-limit/) | Trzech pomocników w Claude Code: pasek zużycia w kolorach, przycinanie gadatliwych wyników, stop dla AI kręcącego się w kółko | (odcinek w przygotowaniu) |
 | [`bezpieczenstwo/`](bezpieczenstwo/) | 12 nawyków bezpiecznego budowania z AI: PDF ze zdaniami do wklejenia do AI i blok do CLAUDE.md / AGENTS.md | „Jak zabezpieczyć apkę zrobioną z AI” |
+| [`claude-desktop/`](claude-desktop/) | Ściąga: 9 nowych funkcji aplikacji Claude na komputer — co to jest, gdzie kliknąć, kiedy się przydaje | „Claude 2.0” |
 
 Każdy folder ma własny `README.md` z instrukcją krok po kroku.
 
